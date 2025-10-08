@@ -1,16 +1,21 @@
-## Hi there 👋
+# 👋 Hi, I'm Shashi Rekha  
 
-<!--
-**shashirekha2627-oss/shashirekha2627-oss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Computer Science Graduate | Software Engineer | Developer Enthusiast**  
 
-Here are some ideas to get you started:
+💻 I’m passionate about learning new technologies, especially in  
+- Java, Python  
+- Web Development  
+- Testing (Manual Testing,Automation testing)  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+🌱 Currently improving my skills in software development and cloud technologies.  
+
+🚀 I’m always open to collaborating on interesting projects or learning opportunities.  
+
+📫 **Reach me at:** your-email@example.com  
+🔗 **LinkedIn:** [linkedin.com/in/your-link](https://www.linkedin.com/in/shashi-rekha02)  
+💼 **GitHub:** [github.com/shashirekha2627-oss](https://github.com/shashirekha2627-oss)
+
+---
+🧠 _“Code is like humor. When you have to explain it, it’s bad.”_
+
 -->
